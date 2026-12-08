@@ -1,0 +1,19 @@
+{
+  "dataset": "PEMS03",
+  "reference_url": "https://github.com/LibCity/Bigscity-LibCity-Datasets/blob/master/pemsd3.py",
+  "reference_checked_on": "2026-11-21",
+  "method": "LibCity pemsd3.py row-clock convention: start2018-09-01T00:00, end2018-12-01T00:00 exclusive, interval300s",
+  "original_row_timestamps_available": false,
+  "calendar_reconstructed": true,
+  "timezone": "published clock labels retained; no timezone or DST conversion",
+  "samples": 26208,
+  "nodes": 358,
+  "npz_sha256": "34859517425eded66a0014db63de54b95d0428c38890741a1710ed4d3b043de8",
+  "csv_sha256": "15be5e8f3d58097ee08d0dda6af7980ea325dc3b26f9940f02e488fdf77202dc",
+  "sensor_ids_sha256": "553bd79618c1e7eb195b467b5a3114d44c5adb43f7ab8b19789fd9dfaa43c439",
+  "node_order_verified_against_csv_header": true,
+  "csv_flow_equals_npz": true,
+  "timestamp_sha256": "f3a0b1f284ee053cf7121f7cd9bc8f6c1d8efbe335819302a08787d02ff13787",
+  "first": "2018-09-01T00:00",
+  "last": "2018-11-30T23:55"
+}

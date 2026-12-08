@@ -1,0 +1,167 @@
+[
+  {
+    "path": "data/packed/PEMS03_clock/provenance.json",
+    "bytes": 991,
+    "sha256": "5e7196d989f061949ffd273fd1b823534b4fe93af0a62554882c51cb4eb8e37f"
+  },
+  {
+    "path": "data/packed/PEMS03_clock/timestamps.npy",
+    "bytes": 209792,
+    "sha256": "f3a0b1f284ee053cf7121f7cd9bc8f6c1d8efbe335819302a08787d02ff13787"
+  },
+  {
+    "path": "data/packed/PeMS04/adjacency.npy",
+    "bytes": 377124,
+    "sha256": "c9a8d0c67cb4c6c67976f05645afc7f98b8276cdca870a3196f713e6e895939a"
+  },
+  {
+    "path": "data/packed/PeMS04/flow.npy",
+    "bytes": 41732480,
+    "sha256": "3f3d8f1cc8a011899b708044f0e956b8826c9d52eddf4165ac463ff933303f97"
+  },
+  {
+    "path": "data/packed/PeMS04/manifest.json",
+    "bytes": 1810,
+    "sha256": "66119f89917f2c027433073e119aefdcdb8f0e7abf431b750ede7b400d21c65a"
+  },
+  {
+    "path": "data/packed/PeMS04/timestamps.npy",
+    "bytes": 136064,
+    "sha256": "97f4b18ea4679f4e034dcd2d78386c02b17604663282e3046a1e78bc440d8006"
+  },
+  {
+    "path": "data/packed/PeMS07/adjacency.npy",
+    "bytes": 3118884,
+    "sha256": "9c422e87dd0513da23a3caede340c364e402d99bb9f8ddef0a5197e0ece581d7"
+  },
+  {
+    "path": "data/packed/PeMS07/flow.npy",
+    "bytes": 199374464,
+    "sha256": "c4123ad550b7f1b23db6218e6a3cad3041b8e616109a98670f8130f8b56de0c3"
+  },
+  {
+    "path": "data/packed/PeMS07/manifest.json",
+    "bytes": 1811,
+    "sha256": "db9c17ff1bd646b036d3648516eba322f717b8eb010c49a3a3baa90a95087483"
+  },
+  {
+    "path": "data/packed/PeMS07/timestamps.npy",
+    "bytes": 225920,
+    "sha256": "f0b23ae2274f5897e44f8cab5cbda080e1fa2a3e89ebc70efc0ce441ee04e213"
+  },
+  {
+    "path": "data/packed/PeMS08/adjacency.npy",
+    "bytes": 115728,
+    "sha256": "4cdcddb4daf955ede8e986aa400c6546606f74e84bef002171d20730c9784d6e"
+  },
+  {
+    "path": "data/packed/PeMS08/flow.npy",
+    "bytes": 24284288,
+    "sha256": "7e926bd13a75c7d62829875e143273df532868f92729b970469ada0e0a5154ec"
+  },
+  {
+    "path": "data/packed/PeMS08/manifest.json",
+    "bytes": 1808,
+    "sha256": "5055333dd0442b30926405478a3475fc1445e6ebc7682fdc86c15e8dc5ad1eac"
+  },
+  {
+    "path": "data/packed/PeMS08/timestamps.npy",
+    "bytes": 142976,
+    "sha256": "48146a529abe2305dd9eab978e8aefd45b2749795166182da43cd2e34a979738"
+  },
+  {
+    "path": "data/PeMs/PEMS03/PEMS03.csv",
+    "bytes": 11994,
+    "sha256": "b978bc1fee8172ac0bb02e6478f0376b68d172ee88c0c3121c60241e42c89fc6"
+  },
+  {
+    "path": "data/PeMs/PEMS03/PEMS03.npz",
+    "bytes": 15800415,
+    "sha256": "34859517425eded66a0014db63de54b95d0428c38890741a1710ed4d3b043de8"
+  },
+  {
+    "path": "data/PeMs/PEMS03/PEMS03.txt",
+    "bytes": 2862,
+    "sha256": "553bd79618c1e7eb195b467b5a3114d44c5adb43f7ab8b19789fd9dfaa43c439"
+  },
+  {
+    "path": "data/PeMs/PEMS03/PEMS03_data.csv",
+    "bytes": 52227017,
+    "sha256": "15be5e8f3d58097ee08d0dda6af7980ea325dc3b26f9940f02e488fdf77202dc"
+  },
+  {
+    "path": "data/PeMs/PEMS04/distance.csv",
+    "bytes": 4511,
+    "sha256": "3e36226ec088ab5fb7d7896f5ae733153e6e27477a759427b65e64adb8be1d23"
+  },
+  {
+    "path": "data/PeMs/PEMS04/pems04.npz",
+    "bytes": 32956284,
+    "sha256": "95a3c9b720fffdb85f0330d09bfab41b0b3cad0ca86c0d7d5f3accacb4ac999a"
+  },
+  {
+    "path": "data/PeMs/PEMS07/PEMS07.csv",
+    "bytes": 15016,
+    "sha256": "f7d127ebf976f1e2d93dc7d7275cef6d8c4c1828c7c8bfbaf3ee1254491314f1"
+  },
+  {
+    "path": "data/PeMs/PEMS07/PEMS07.npz",
+    "bytes": 43705518,
+    "sha256": "a07887e610aa986276209bc9384d14ed7858fdcad1ded67f53dca19eb828600b"
+  },
+  {
+    "path": "data/PeMs/PEMS08/distance.csv",
+    "bytes": 3736,
+    "sha256": "e5ab2a62f275741e6b07d3fba1623883ff9d692d406a44724d26efddc5e24b20"
+  },
+  {
+    "path": "data/PeMs/PEMS08/pems08.npz",
+    "bytes": 18525419,
+    "sha256": "e1d03ce74e9fb79149e6e7c37c680214822c4a285baa2f42278cacabcd25c075"
+  },
+  {
+    "path": "data/README.md",
+    "bytes": 914,
+    "sha256": "98357bb6c1b002cd6d94fc092eb892b1d7929549ac49522d15cfeb99b7fc937c"
+  },
+  {
+    "path": "data/speed/cache/METR-LA.json",
+    "bytes": 845,
+    "sha256": "3ccd47ecd10b9e7c5892284e0c510940ee9f2bbd9f6f7f0b472d69a98aceee8a"
+  },
+  {
+    "path": "data/speed/cache/METR-LA.npz",
+    "bytes": 11059089,
+    "sha256": "9594c17d017a4bc51297a135bd54e4cfb230523982bf1902f2a8ff12b84f42af"
+  },
+  {
+    "path": "data/speed/cache/PEMS-BAY.json",
+    "bytes": 1142,
+    "sha256": "fb929cc8c5b5ac4c79bb641b5068fead97412e43f84a4a2f8b9b36acd33a608c"
+  },
+  {
+    "path": "data/speed/cache/PEMS-BAY.npz",
+    "bytes": 23410185,
+    "sha256": "0d262f57680bcbebb9f79180e37936587eb78b2394a52895098137d72a788df7"
+  },
+  {
+    "path": "data/speed/raw/metr-la.h5",
+    "bytes": 57038056,
+    "sha256": "64784b76d6fb8ec9bff4b6decafb354da2bb37840468fdccee5044e511277c05"
+  },
+  {
+    "path": "data/speed/raw/pems-bay.h5",
+    "bytes": 135930936,
+    "sha256": "65d69fb0a2323dba9867179eb7af47c8b814186bc459ff0a4937d21614153c8f"
+  },
+  {
+    "path": "data/speed/raw/sensor_graph/adj_mx.pkl",
+    "bytes": 680459,
+    "sha256": "a35687c6e15aa228dc45027b0ed2a0ea0f4ec78f573deb992c595092d12f61b3"
+  },
+  {
+    "path": "data/speed/raw/sensor_graph/adj_mx_bay.pkl",
+    "bytes": 1681480,
+    "sha256": "116275f5704d0d492018e14c047f7ae5004385b450aa907f88424055a4a97370"
+  }
+]
